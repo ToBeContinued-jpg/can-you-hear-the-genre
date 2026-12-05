@@ -113,10 +113,14 @@ features such as speechiness and acousticness.
 
 I investigated whether missingness in the `tempo` column was associated with musical genre and musical mode.
 
+### Tempo Missingness Permutation Test
 
 <iframe src="assets/missingness-test.html"
-  width="100%" height="500"
-  frameborder="0"></iframe>
+width="100%" height="500" frameborder="0"></iframe>
+
+The observed TVD of 0.1949 lies far beyond the
+simulated null distribution, providing evidence
+that tempo missingness is associated with genre.
 
 ### NMAR Analysis
 
@@ -143,6 +147,9 @@ I investigated whether hip-hop songs have higher average speechiness scores than
 **Alternative Hypothesis:** Hip-hop songs have higher mean speechiness than electronic songs.
 
 I used the difference in mean speechiness (hip-hop minus electronic) as the test statistic and a significance level of 0.05.
+
+<iframe src="assets/hypothesis-test.html"
+width="100%" height="500" frameborder="0"></iframe>
 
 After excluding a duplicated recording, the observed mean speechiness was approximately 0.1304 for hip-hop and 0.0818 for electronic music, producing a difference of 0.04861.
 
@@ -236,6 +243,11 @@ Using a permutation test with 1,000 simulations, I obtained a p-value of 0.001. 
 The model performed significantly better on high-acousticness tracks. One possible explanation is that these groups have different genre compositions, and some genres may be easier to classify than others.
 
 This analysis evaluates consistency across musical characteristics, rather than demographic fairness.
+
+### Classification Accuracy Difference
+
+<iframe src="assets/fairness-test.html"
+width="100%" height="500" frameborder="0"></iframe>
 
 ## Conclusion
 
