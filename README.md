@@ -40,9 +40,21 @@ The danceability distribution showed that many songs had moderate-to-high dancea
 The energy distribution had a median of approximately 0.559. Its relatively wide spread suggested that different musical genres might have distinguishable energy characteristics.
 
 
+#### Danceability Distribution
+
 <iframe src="assets/danceability.html"
-  width="100%" height="500"
-  frameborder="0"></iframe>
+width="100%" height="500" frameborder="0"></iframe>
+
+Most tracks have moderate-to-high danceability, with
+many scores concentrated between 0.4 and 0.8.
+
+#### Energy Distribution
+
+<iframe src="assets/energy-distribution.html"
+width="100%" height="500" frameborder="0"></iframe>
+
+Energy has a median of approximately 0.559, with
+substantial variation across tracks.
 
 
 ### Bivariate Analysis
@@ -53,10 +65,23 @@ A comparison of danceability showed that hip-hop generally had higher danceabili
 
 These results suggested that combining several numerical features might be more effective than using any single feature.
 
+#### Energy by Musical Genre
 
 <iframe src="assets/energy-by-genre.html"
-  width="100%" height="500"
-  frameborder="0"></iframe>
+width="100%" height="500" frameborder="0"></iframe>
+
+Classical music has substantially lower energy than
+electronic, hip-hop, and rock. However, the latter
+three genres have overlapping energy distributions.
+
+#### Danceability by Musical Genre
+
+<iframe src="assets/danceability-by-genre.html"
+width="100%" height="500" frameborder="0"></iframe>
+
+Hip-hop has the highest median danceability.
+Danceability helps distinguish some genres that
+have similar energy distributions.
 
 ### Interesting Aggregates
 
@@ -73,6 +98,16 @@ I calculated average numerical audio characteristics for each genre using pandas
 Hip-hop and electronic had similar average energy but differed in speechiness and danceability. Classical and jazz both had relatively high acousticness, while classical had substantially lower energy.
 
 These similarities and differences support the idea that multiple audio features may be needed for reliable genre prediction.
+
+#### Average Audio Characteristics by Genre
+
+<iframe src="assets/genre-heatmap.html"
+width="100%" height="500" frameborder="0"></iframe>
+
+The heatmap reveals that some genres share similar
+average characteristics but differ in specific
+features such as speechiness and acousticness.
+```
 
 ## Assessment of Missingness
 
