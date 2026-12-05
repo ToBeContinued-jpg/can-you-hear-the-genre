@@ -23,6 +23,14 @@ I also discovered 98 repeated track-ID occurrences. After removing seven exact d
 
 For the single-label classification task, I removed repeated recordings and excluded track IDs assigned to multiple genres to avoid contradictory labels and data leakage.
 
+| track_name             | track_genre   |   energy |   danceability |   speechiness |   acousticness |
+|:-----------------------|:--------------|---------:|---------------:|--------------:|---------------:|
+| Zara Zara              | classical     |    0.268 |          0.643 |        0.09   |          0.593 |
+| Kajra Re               | classical     |    0.898 |          0.484 |        0.164  |          0.365 |
+| Zara Zara - Lofi       | classical     |    0.638 |          0.608 |        0.0292 |          0.581 |
+| Vaseegara              | classical     |    0.293 |          0.695 |        0.0431 |          0.596 |
+| Zara Zara - LoFi Chill | classical     |    0.308 |          0.583 |        0.0465 |          0.581 |
+
 ### Univariate Analysis
 
 I explored the distributions of danceability and energy across the selected genres.
