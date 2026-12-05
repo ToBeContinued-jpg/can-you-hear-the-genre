@@ -107,7 +107,7 @@ width="100%" height="500" frameborder="0"></iframe>
 The heatmap reveals that some genres share similar
 average characteristics but differ in specific
 features such as speechiness and acousticness.
-```
+
 
 ## Assessment of Missingness
 
