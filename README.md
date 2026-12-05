@@ -31,6 +31,12 @@ The danceability distribution showed that many songs had moderate-to-high dancea
 
 The energy distribution had a median of approximately 0.559. Its relatively wide spread suggested that different musical genres might have distinguishable energy characteristics.
 
+
+<iframe src="assets/danceability.html"
+  width="100%" height="500"
+  frameborder="0"></iframe>
+
+
 ### Bivariate Analysis
 
 Comparing energy across genres revealed substantial differences. Classical music generally had much lower energy, while hip-hop, electronic, and rock had relatively similar energy distributions.
@@ -38,6 +44,11 @@ Comparing energy across genres revealed substantial differences. Classical music
 A comparison of danceability showed that hip-hop generally had higher danceability than electronic and rock. Although this helped distinguish some genres, their distributions still overlapped.
 
 These results suggested that combining several numerical features might be more effective than using any single feature.
+
+
+<iframe src="assets/energy-by-genre.html"
+  width="100%" height="500"
+  frameborder="0"></iframe>
 
 ### Interesting Aggregates
 
@@ -58,6 +69,11 @@ These similarities and differences support the idea that multiple audio features
 ## Assessment of Missingness
 
 I investigated whether missingness in the `tempo` column was associated with musical genre and musical mode.
+
+
+<iframe src="assets/missingness-test.html"
+  width="100%" height="500"
+  frameborder="0"></iframe>
 
 ### NMAR Analysis
 
